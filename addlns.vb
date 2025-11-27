@@ -6,7 +6,7 @@ Private IMAGE_SCALE As Double  ' Image scale ratio (0.1 to 2.0)
 ' Default values
 Private Const DEFAULT_CHECK_INTERVAL As Double = 0.5
 Private Const DEFAULT_ROWS_TO_SKIP As Long = 3
-Private Const DEFAULT_IMAGE_SCALE As Double = 0.75  ' 100% original size
+Private Const DEFAULT_IMAGE_SCALE As Double = 0.75  ' 75% original size
 ' ========================================
 
 ' Windows API declarations
